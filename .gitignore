@@ -33,3 +33,6 @@ outputs/rasters/
 *.[cC][pP][gG]
 *.shp.xml
 *.gz
+
+# Local agent instructions (do not publish)
+AGENT.md
