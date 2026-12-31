@@ -1,0 +1,35 @@
+# R temporary and session files
+.Rhistory
+.Rapp.history
+.RData
+.RDataTmp
+.Ruserdata
+.Rproj.user/
+*.Rout
+Rplots.pdf
+.Renviron
+*.tmp
+*.part
+
+# renv local library
+renv/library/
+renv/local/
+renv/staging/
+
+# Data and raster outputs
+data/
+outputs/rasters/
+
+# Spatial and survey binaries
+*.[dD][tT][aA]
+*.[tT][iI][fF]
+*.[tT][iI][fF][fF]
+*.[sS][hH][pP]
+*.[dD][bB][fF]
+*.[sS][hH][xX]
+*.[pP][rR][jJ]
+*.[zZ][iI][pP]
+*.[sS][bB][nNxX]
+*.[cC][pP][gG]
+*.shp.xml
+*.gz
